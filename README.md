@@ -1,5 +1,11 @@
 # Bloomforge Atelier
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/petersontec101-pixel/bloomforge-atelier/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/petersontec101-pixel/bloomforge-atelier/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)'s "Make the best roguelike deckbuilder game" bounty.
+
 An original single-player roguelike deckbuilder. The clockwork pests have
 overrun the sky-garden: build an elemental deck, chain combos, and prune
 the Clockwork Gardener himself.
